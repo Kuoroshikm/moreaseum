@@ -1,0 +1,6 @@
+{
+  "name": "Classical Art Museum",
+  "description": "Preserving and showcasing timeless masterpieces from Greek, Roman, Renaissance, and Baroque periods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
